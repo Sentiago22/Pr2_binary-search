@@ -7,7 +7,7 @@ on:
     branches: [ "master" ]
 
 env:
-  TARGET_VALUE: ${{ secrets.TARGET_VALUE }}
+  TARGET_VALUE: "14"
 
 jobs:
   build:
